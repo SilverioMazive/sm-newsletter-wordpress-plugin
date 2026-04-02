@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inscrição</title>
+    <style>
+        .sm_newsletter_container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .sm_newsletter_form {
+            display: flex;
+            border: 1px solid #444;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .sm_newsletter_label {
+            display: none;
+        }
+
+        .sm_newsletter_input {
+            flex: 1;
+            padding: 12px 16px;
+            border: none;
+            outline: none;
+            background: transparent;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .sm_newsletter_input::placeholder {
+            color: #aaa;
+        }
+
+        .sm_newsletter_button {
+            background: #ff6600;
+            border: none;
+            color: white;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .sm_newsletter_button:hover {
+            background: #ff8533;
+        }
+
+        .sm_newsletter_disclaimer {
+            margin-top: 10px;
+            color: #bbb;
+            line-height: 1.4;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="sm_newsletter_container">
+        <form method="post" action="" class="sm_newsletter_form">
+            <label for="sm_newsletter_email" class="sm_newsletter_label">Assinar para newsletter:</label>
+            <input type="email" name="sm_newsletter_email" id="sm_newsletter_email" placeholder="Insira seu e-mail" class="sm_newsletter_input" required />
+            <input type="hidden" name="sm_newsletter_estado" value="on" />
+            <input type="submit" name="sm_newsletter_submit" value="Inscrever-se" class="sm_newsletter_button" />
+        </form>
+        <p class="sm_newsletter_disclaimer">
+            Ao clicar em Inscrever-se, você confirma que leu e concorda com nossas diretrizes e condições de uso.
+        </p>
+    </div>
+</body>
+
+</html>
